@@ -1,0 +1,120 @@
+body{
+    font-family:'Gill Sans', 'Gill Sans MT', 'Calibri', 'Trebuchet MS', sans-serif;
+}
+
+#title{
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+a:hover{
+    border: 5px solid black;
+    color: blue;
+    text-decoration: underline;
+}
+
+nav{
+    font-size: 25px;
+    display:flex;
+    flex-direction:row;
+    justify-content: space-around;
+    border-top: 1px solid gray;
+    border-bottom: 1px solid gray;
+    padding: 3px;
+    font-weight:bold;
+}
+
+#stuy{
+    padding: 30px;
+    width: 1000px;
+}
+
+#description{
+    display: flex;
+    flex-direction: row;
+}
+
+footer{
+    width: 98%;
+    position:absolute;
+    bottom: 20px;
+    font-size: 20px;
+    border-top: 2px solid gray;
+    padding: 10px;
+}
+
+li{
+    font-size: 50px
+}
+
+#smaller_list{
+    height: calc(100vh - 72px);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+
+}
+
+#cat_gif{
+    width: 600px;
+
+}
+
+#about_gif{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#elden{
+    width: 200px;
+}
+
+#elden_list{
+    display: flex;
+    align-items:center;
+}
+
+#minecraft_list{
+    display: flex;
+    align-items:center;
+}
+
+#honkai_list{
+    display:flex;
+    align-items:center;
+}
+
+#roblox_list{
+    display: flex;
+    align-items: center;
+}
+
+#gambling{
+    width: 400px;
+}
+
+#gag{
+    width: 400px;
+}
+
+select{
+    font-size: 30px;
+}
+
+#schoolDiv{
+    display:flex;
+}
+
+#stuy_audi{
+    width:1500px;
+    padding: 10px;
+}
+

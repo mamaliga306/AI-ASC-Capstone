@@ -1,0 +1,101 @@
+body {
+    background-image: url(images/hollow.gif);
+    color: white;
+    font-family: Helvetica;
+    text-align: center;
+    display:flex;
+    flex-direction: column;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+#GPT {
+    width: 400px;
+}
+
+h1 {
+    font-size: 40px;
+    padding: 10px;
+}
+
+#container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;     
+    flex-wrap: wrap;
+    display: none;
+}
+
+.home_page {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;     
+    flex-wrap: wrap;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.items:hover {
+    font-weight: bold;
+    color: lightblue;
+}
+
+.nav_bar {
+    color: white;
+    background-color: transparent;
+    font-size: 20px;
+    font-family: Helvetica;
+    display: flex;
+    flex-direction: row;
+    align-content: flex-end;
+    justify-content: space-around;
+    padding: 5px;
+}
+
+img {
+    width: 75%;
+}
+
+.info {
+    cursor: pointer;
+    width: 33%;
+    margin: 15px;
+    padding: 25px;
+    border: 2px solid magenta;
+    color: transparent;
+}
+
+.txt {
+    color: cyan;
+}
+
+.info:hover {
+    border-top: 6px solid silver;
+    border-bottom: 6px solid silver;
+    border-left: 4px solid silver;
+    border-right: 4px solid silver;
+    color: orange;
+}
+
+button {
+  cursor: pointer;
+  background-color: transparent;
+  color: cyan;
+  padding: 20px 40px;
+  font-size: 30px;
+  border: 2px solid magenta;
+  border-radius: 12px;
+}
+
+button:hover {
+    border-top: 6px solid silver;
+    border-bottom: 6px solid silver;
+    border-left: 4px solid silver;
+    border-right: 4px solid silver;
+    color: orange;
+}
